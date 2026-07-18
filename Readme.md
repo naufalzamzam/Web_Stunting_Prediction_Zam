@@ -11,7 +11,7 @@ Butuh dua terminal yang jalan bersamaan.
 ### Terminal 1 — FastAPI
 
 ```bash
-cd Dev_Weekend_ML/ML
+cd Dev_Weekend_ML
 venv\Scripts\activate              # Windows
 # atau: source venv/bin/activate  # Mac/Linux
 uvicorn main:app --reload --port 8001
