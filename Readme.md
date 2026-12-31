@@ -12,8 +12,9 @@ Butuh dua terminal yang jalan bersamaan.
 
 ```bash
 cd Dev_Weekend_ML
-venv\Scripts\activate              # Windows
-# atau: source venv/bin/activate  # Mac/Linux
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirement.txt
 uvicorn main:app --reload --port 8001
 ```
 
@@ -21,6 +22,10 @@ uvicorn main:app --reload --port 8001
 
 ```bash
 cd stunting-laravel
+composer install
+copy .env.example .env
+php artisan key:generate
+php artisan migrate
 php artisan serve
 ```
 
